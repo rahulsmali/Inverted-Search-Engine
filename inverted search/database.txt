@@ -1,0 +1,9 @@
+#8
+is 1 rahul.txt 1
+#12
+my 1 rahul.txt 1
+mali 1 rahul.txt 1
+#13
+name 1 rahul.txt 1
+#17
+rahul 1 rahul.txt 1

@@ -1,4 +1,4 @@
-# INVERTED-SEARCH-ENGINE-
+
 # 🔍 Inverted Search Engine (C Project)
 
 ## 📌 Project Overview
